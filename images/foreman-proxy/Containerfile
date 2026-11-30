@@ -6,7 +6,7 @@ LABEL org.opencontainers.image.title="Foreman Smart Proxy" \
 
 ARG FOREMAN_VERSION=nightly
 ARG KATELLO_VERSION=nightly
-ARG FOREMAN_PROXY_PLUGINS="remote_execution_ssh ansible container_gateway dhcp_infoblox dns_infoblox"
+ARG FOREMAN_PROXY_PLUGINS="remote_execution_ssh ansible container_gateway dhcp_infoblox dns_infoblox openscap"
 ARG FOREMAN_PROXY_UID=991
 ARG FOREMAN_PROXY_GID=991
 
