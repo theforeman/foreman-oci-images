@@ -1,4 +1,4 @@
-FROM quay.io/centos/centos:stream10@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b
+FROM quay.io/centos/centos:stream10@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33
 
 # Remove the private TLS key shipped in the CentOS Stream 10 image. It is not
 # owned by an RPM and postfix is not used by these containers.
