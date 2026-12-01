@@ -438,13 +438,13 @@ arches:
     name: openldap
     evr: 2.6.13-1.el10
     sourcerpm: openldap-2.6.13-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-3.5.9-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-3.5.9-2.el10.x86_64.rpm
     repoid: baseos
-    size: 1332882
-    checksum: sha256:2c9b63c93997a2e259c8d31ef84fb2514dba7dab8adcb39e9dc79cf37e9be9d6
+    size: 1332903
+    checksum: sha256:29cf71792f276b0fe99eae67f36c5ea6df79300b2bd7f19bcd8b0c86cedd160d
     name: openssl
-    evr: 1:3.5.9-1.el10
-    sourcerpm: openssl-3.5.9-1.el10.src.rpm
+    evr: 1:3.5.9-2.el10
+    sourcerpm: openssl-3.5.9-2.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/policycoreutils-3.11-1.el10.x86_64.rpm
     repoid: baseos
     size: 276574
@@ -466,27 +466,27 @@ arches:
     name: python3-setuptools
     evr: 69.0.3-12.el10
     sourcerpm: python-setuptools-69.0.3-12.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-29.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
     repoid: baseos
-    size: 18006
-    checksum: sha256:60217a7a419534005fef8f5db6c5023954ab3ca0e21db836b457c9d0f43284aa
+    size: 18314
+    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-29.el10
-    sourcerpm: rpm-4.19.1.1-29.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-35.el10.x86_64.rpm
+    evr: 4.19.1.1-30.el10
+    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 6083032
-    checksum: sha256:1ccc2b40ec4a86f03098558438e67827e1f1630914094cf8a7e6e0098e9308e9
+    size: 6080746
+    checksum: sha256:ad323153105399b997b9aba9d54a4746833c1b9b146563ab325d3d3dccd748d9
     name: systemd
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-35.el10.x86_64.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 343419
-    checksum: sha256:d0e84e8620beba4146c946187d648ff22a4a393bb614de5fb3d993c520c05e44
+    size: 343698
+    checksum: sha256:522144415870fe4e328af319316a8b47532ad6e1f6a109170a8bbc2608faef92
     name: systemd-pam
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/xz-5.6.2-5.el10.x86_64.rpm
     repoid: baseos
     size: 491253
@@ -2311,12 +2311,12 @@ arches:
     checksum: sha256:ffe4f013c1b87ac54545752b7a13ab40ca4d1ccb025516b5c3b7f39e046c7aaa
     name: openldap
     evr: 2.6.13-1.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/openssl-3.5.9-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/openssl-3.5.9-2.el10.src.rpm
     repoid: baseos-source
-    size: 54100612
-    checksum: sha256:635df2aea548f463d897854d776abb6adb29050769cb5225ae355ab0ba49979a
+    size: 54165418
+    checksum: sha256:2339369ba117f26c0c60714d125aef588907a4b6bfd6e7003232bff366410762
     name: openssl
-    evr: 1:3.5.9-1.el10
+    evr: 1:3.5.9-2.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/policycoreutils-3.11-1.el10.src.rpm
     repoid: baseos-source
     size: 8274355
@@ -2335,18 +2335,18 @@ arches:
     checksum: sha256:b3ebce130dc42384819eb9cec200c9b50d4f7184de5b6a5027eacebed630cfc4
     name: python-setuptools
     evr: 69.0.3-12.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-29.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
     repoid: baseos-source
-    size: 6074695
-    checksum: sha256:23f7ede379296099af9424c00ecd573ec2ffb0ed000f4b27585dc3bae399005d
+    size: 6084095
+    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
     name: rpm
-    evr: 4.19.1.1-29.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-35.el10.src.rpm
+    evr: 4.19.1.1-30.el10
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-37.el10.src.rpm
     repoid: baseos-source
-    size: 20785419
-    checksum: sha256:4d3b74c5ca1f1a0b21db334f004169f44e13d57b6e99123072c71b29339868cc
+    size: 20792463
+    checksum: sha256:598cb4dd8230edc315f1b1e9ad60905459db4565bd03596e5271be9cfa50ca11
     name: systemd
-    evr: 257-35.el10
+    evr: 257-37.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/xz-5.6.2-5.el10.src.rpm
     repoid: baseos-source
     size: 2401366
