@@ -543,13 +543,13 @@ arches:
     name: python3-urllib3
     evr: 1.26.19-4.el10
     sourcerpm: python-urllib3-1.26.19-4.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-29.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
     repoid: baseos
-    size: 18006
-    checksum: sha256:60217a7a419534005fef8f5db6c5023954ab3ca0e21db836b457c9d0f43284aa
+    size: 18314
+    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-29.el10
-    sourcerpm: rpm-4.19.1.1-29.el10.src.rpm
+    evr: 4.19.1.1-30.el10
+    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/sudo-1.9.17-13.p2.el10.x86_64.rpm
     repoid: baseos
     size: 1419078
@@ -557,20 +557,20 @@ arches:
     name: sudo
     evr: 1.9.17-13.p2.el10
     sourcerpm: sudo-1.9.17-13.p2.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-35.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 6083032
-    checksum: sha256:1ccc2b40ec4a86f03098558438e67827e1f1630914094cf8a7e6e0098e9308e9
+    size: 6080746
+    checksum: sha256:ad323153105399b997b9aba9d54a4746833c1b9b146563ab325d3d3dccd748d9
     name: systemd
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-35.el10.x86_64.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 343419
-    checksum: sha256:d0e84e8620beba4146c946187d648ff22a4a393bb614de5fb3d993c520c05e44
+    size: 343698
+    checksum: sha256:522144415870fe4e328af319316a8b47532ad6e1f6a109170a8bbc2608faef92
     name: systemd-pam
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
   - url: https://yum.theforeman.org/plugins/5.0/el10/x86_64/ansible-collection-theforeman-foreman-6.0.0-1.el10.noarch.rpm
     repoid: foreman-plugins
     size: 503310
@@ -1326,24 +1326,24 @@ arches:
     checksum: sha256:ef09c359abf77f516acbd63537517468fba9429e75ccd98c20fbc0b25c985ab7
     name: python3.12
     evr: 3.12.16-2.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-29.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
     repoid: baseos-source
-    size: 6074695
-    checksum: sha256:23f7ede379296099af9424c00ecd573ec2ffb0ed000f4b27585dc3bae399005d
+    size: 6084095
+    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
     name: rpm
-    evr: 4.19.1.1-29.el10
+    evr: 4.19.1.1-30.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/sudo-1.9.17-13.p2.el10.src.rpm
     repoid: baseos-source
     size: 5543593
     checksum: sha256:e473250f99d9b562077c7bcc62b7b22d10b7058963dbd1cb1bfa2d1d6ce57845
     name: sudo
     evr: 1.9.17-13.p2.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-35.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-37.el10.src.rpm
     repoid: baseos-source
-    size: 20785419
-    checksum: sha256:4d3b74c5ca1f1a0b21db334f004169f44e13d57b6e99123072c71b29339868cc
+    size: 20792463
+    checksum: sha256:598cb4dd8230edc315f1b1e9ad60905459db4565bd03596e5271be9cfa50ca11
     name: systemd
-    evr: 257-35.el10
+    evr: 257-37.el10
   - url: https://yum.theforeman.org/plugins/5.0/el10/source/ansible-collection-theforeman-foreman-6.0.0-1.el10.src.rpm
     repoid: foreman-plugins-source
     size: 535197
