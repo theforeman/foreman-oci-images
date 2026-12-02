@@ -13,11 +13,15 @@ metadata:
       event == "pull_request" &&
       target_branch == "foreman-5.0" &&
       (
+        "images/foreman".pathChanged() ||
+        "images/foreman/***".pathChanged() ||
         "images/foreman-proxy".pathChanged() ||
         "images/foreman-proxy/***".pathChanged() ||
         "Makefile".pathChanged() ||
         "repos".pathChanged() ||
         "repos/***".pathChanged() ||
+        ".tekton/foreman-5-0-push.yaml".pathChanged() ||
+        ".tekton/foreman-5-0-pull-request.yaml".pathChanged() ||
         ".tekton/foreman-proxy-5-0-push.yaml".pathChanged() ||
         ".tekton/foreman-proxy-5-0-pull-request.yaml".pathChanged()
       )
