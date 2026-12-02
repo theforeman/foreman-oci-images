@@ -9,7 +9,7 @@ metadata:
     build.appstudio.redhat.com/target_branch: '{{target_branch}}'
     pipelinesascode.tekton.dev/cancel-in-progress: "true"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
-    pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && target_branch == "master" && ( "images/foreman/***".pathChanged() || ".tekton/foreman-develop-pull-request.yaml".pathChanged() )
+    pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && target_branch == "master" && ( "images/foreman/***".pathChanged() || "images/foreman-proxy/***".pathChanged() || "repos/***".pathChanged() || "Makefile".pathChanged() || ".tekton/foreman-develop-push.yaml".pathChanged() || ".tekton/foreman-develop-pull-request.yaml".pathChanged() || ".tekton/foreman-proxy-develop-push.yaml".pathChanged() || ".tekton/foreman-proxy-develop-pull-request.yaml".pathChanged() )
   creationTimestamp:
   labels:
     appstudio.openshift.io/application: foreman
