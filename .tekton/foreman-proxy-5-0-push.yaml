@@ -12,16 +12,28 @@ metadata:
       target_branch == "foreman-5.0" &&
       body.commits.exists(commit,
         commit.added.exists(path,
-          path == "Makefile" || path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
-          path == "repos" || path.startsWith("repos/") || path == ".tekton/foreman-proxy-5-0-push.yaml"
+          path == "Makefile" ||
+          path == "images/foreman" || path.startsWith("images/foreman/") ||
+          path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
+          path == "repos" || path.startsWith("repos/") ||
+          path == ".tekton/foreman-5-0-push.yaml" ||
+          path == ".tekton/foreman-proxy-5-0-push.yaml"
         ) ||
         commit.modified.exists(path,
-          path == "Makefile" || path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
-          path == "repos" || path.startsWith("repos/") || path == ".tekton/foreman-proxy-5-0-push.yaml"
+          path == "Makefile" ||
+          path == "images/foreman" || path.startsWith("images/foreman/") ||
+          path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
+          path == "repos" || path.startsWith("repos/") ||
+          path == ".tekton/foreman-5-0-push.yaml" ||
+          path == ".tekton/foreman-proxy-5-0-push.yaml"
         ) ||
         commit.removed.exists(path,
-          path == "Makefile" || path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
-          path == "repos" || path.startsWith("repos/") || path == ".tekton/foreman-proxy-5-0-push.yaml"
+          path == "Makefile" ||
+          path == "images/foreman" || path.startsWith("images/foreman/") ||
+          path == "images/foreman-proxy" || path.startsWith("images/foreman-proxy/") ||
+          path == "repos" || path.startsWith("repos/") ||
+          path == ".tekton/foreman-5-0-push.yaml" ||
+          path == ".tekton/foreman-proxy-5-0-push.yaml"
         )
       )
   labels:
