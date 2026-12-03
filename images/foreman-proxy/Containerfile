@@ -1,4 +1,4 @@
-FROM quay.io/foreman/base@sha256:a20af22f7fa89a0a9c4c8c6e1f255b3d3bd7da34603f0563a0b0db0478da0376
+FROM quay.io/foreman/base@sha256:27ba4f95360367ffd8a7c2b6fc9cebb7add4a42a874dbd68b3a1f2ebadb0896b
 
 LABEL org.opencontainers.image.title="Foreman Smart Proxy" \
     org.opencontainers.image.description="Foreman Smart Proxy provides location-specific services and integrations for managing infrastructure with Foreman." \
