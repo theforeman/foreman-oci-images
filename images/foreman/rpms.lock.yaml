@@ -732,13 +732,13 @@ arches:
     name: rubygem-foreman_kubevirt
     evr: 0.6.0-2.el10
     sourcerpm: rubygem-foreman_kubevirt-0.6.0-2.el10.src.rpm
-  - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman_remote_execution-18.1.1-1.fm5_1.el10.noarch.rpm
+  - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman_remote_execution-18.1.2-1.fm5_1.el10.noarch.rpm
     repoid: foreman-plugins
-    size: 1384473
-    checksum: sha256:64d6191e3193da7aef171491fb36a34c28792a6ccd9652dea8bf89778be196d2
+    size: 1384719
+    checksum: sha256:6cc34055227b0c1030dca0474ec7bb37404f2c44e39860b1ef72710f8877fda9
     name: rubygem-foreman_remote_execution
-    evr: 18.1.1-1.fm5_1.el10
-    sourcerpm: rubygem-foreman_remote_execution-18.1.1-1.fm5_1.el10.src.rpm
+    evr: 18.1.2-1.fm5_1.el10
+    sourcerpm: rubygem-foreman_remote_execution-18.1.2-1.fm5_1.el10.src.rpm
   - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman_webhooks-6.0.1-1.el10.noarch.rpm
     repoid: foreman-plugins
     size: 210399
@@ -2537,12 +2537,12 @@ arches:
     checksum: sha256:419651026355bf057c5112e9aea8ba573860582920ec6ec9f6c4402da4995486
     name: rubygem-foreman_kubevirt
     evr: 0.6.0-2.el10
-  - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman_remote_execution-18.1.1-1.fm5_1.el10.src.rpm
+  - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman_remote_execution-18.1.2-1.fm5_1.el10.src.rpm
     repoid: foreman-plugins-source
-    size: 749147
-    checksum: sha256:83ee335c9556f2d104424627274d9e6ceab3cb113778a79b2b8ad00ba90d416d
+    size: 749135
+    checksum: sha256:abf9e308ea7d05d3a6846d1d7410de336c961f7ed32a978eb12e88d71eff7a01
     name: rubygem-foreman_remote_execution
-    evr: 18.1.1-1.fm5_1.el10
+    evr: 18.1.2-1.fm5_1.el10
   - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman_webhooks-6.0.1-1.el10.src.rpm
     repoid: foreman-plugins-source
     size: 103474
