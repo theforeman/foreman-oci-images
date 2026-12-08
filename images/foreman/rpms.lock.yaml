@@ -473,20 +473,20 @@ arches:
     name: rpm-plugin-syslog
     evr: 4.19.1.1-30.el10
     sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-37.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-41.el10.x86_64.rpm
     repoid: baseos
-    size: 6080746
-    checksum: sha256:ad323153105399b997b9aba9d54a4746833c1b9b146563ab325d3d3dccd748d9
+    size: 6085928
+    checksum: sha256:2ffc4635c9c1549139c969b85a558c3d1f6b2c9145e98bd511f413530ce3797b
     name: systemd
-    evr: 257-37.el10
-    sourcerpm: systemd-257-37.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-37.el10.x86_64.rpm
+    evr: 257-41.el10
+    sourcerpm: systemd-257-41.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-41.el10.x86_64.rpm
     repoid: baseos
-    size: 343698
-    checksum: sha256:522144415870fe4e328af319316a8b47532ad6e1f6a109170a8bbc2608faef92
+    size: 344561
+    checksum: sha256:9b2894f806463d5eeb63c9c940bd16d770e95a2f6538a32f5a7dcb890b29fb37
     name: systemd-pam
-    evr: 257-37.el10
-    sourcerpm: systemd-257-37.el10.src.rpm
+    evr: 257-41.el10
+    sourcerpm: systemd-257-41.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/xz-5.6.2-5.el10.x86_64.rpm
     repoid: baseos
     size: 491253
@@ -2341,12 +2341,12 @@ arches:
     checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
     name: rpm
     evr: 4.19.1.1-30.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-41.el10.src.rpm
     repoid: baseos-source
-    size: 20792463
-    checksum: sha256:598cb4dd8230edc315f1b1e9ad60905459db4565bd03596e5271be9cfa50ca11
+    size: 20819927
+    checksum: sha256:17ae2df4fc11abd0a30cec86e4878e258c86294c77079dda51ec32a8d8ff3388
     name: systemd
-    evr: 257-37.el10
+    evr: 257-41.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/xz-5.6.2-5.el10.src.rpm
     repoid: baseos-source
     size: 2401366
