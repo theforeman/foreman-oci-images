@@ -25,13 +25,13 @@ arches:
     name: libisofs
     evr: 1.5.6-6.el10
     sourcerpm: libisofs-1.5.6-6.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/libvirt-libs-12.9.0-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/libvirt-libs-12.10.0-1.el10.x86_64.rpm
     repoid: appstream
-    size: 6366425
-    checksum: sha256:5007d6b37ea1d5debb902d901a5fc903a662c043aabbf6644541361e2235204e
+    size: 6554390
+    checksum: sha256:9aae4955e0cf2d3780860d1681fec36e343d96525a9942824c4ab11050d0db19
     name: libvirt-libs
-    evr: 12.9.0-1.el10
-    sourcerpm: libvirt-12.9.0-1.el10.src.rpm
+    evr: 12.10.0-1.el10
+    sourcerpm: libvirt-12.10.0-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/libwsman1-2.8.1-3.el10.x86_64.rpm
     repoid: appstream
     size: 141321
@@ -277,20 +277,20 @@ arches:
     name: dbus-common
     evr: 1:1.14.10-6.el10
     sourcerpm: dbus-1.14.10-6.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-1.02.217-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-1.02.218-1.el10.x86_64.rpm
     repoid: baseos
-    size: 152209
-    checksum: sha256:d68e4237966de76c62e141e93d1e643a92f2300b7241667a8cbd867db0ee2051
+    size: 153860
+    checksum: sha256:d74757c867678fd386db9c43b0f50572b450eef8a021fa4c28435a807ce01138
     name: device-mapper
-    evr: 10:1.02.217-1.el10
-    sourcerpm: lvm2-2.03.43-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-libs-1.02.217-1.el10.x86_64.rpm
+    evr: 10:1.02.218-1.el10
+    sourcerpm: lvm2-2.03.44-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-libs-1.02.218-1.el10.x86_64.rpm
     repoid: baseos
-    size: 201573
-    checksum: sha256:3ff5b8c7b4235d6e1dcad93e039b4705c59ec33b8955bc313bdff79e7cf2838e
+    size: 201982
+    checksum: sha256:c6a1b27355a8d1f4c2e036e37cd39213c36b9715f689ac7875489582a6f8b09c
     name: device-mapper-libs
-    evr: 10:1.02.217-1.el10
-    sourcerpm: lvm2-2.03.43-1.el10.src.rpm
+    evr: 10:1.02.218-1.el10
+    sourcerpm: lvm2-2.03.44-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/diffutils-3.10-8.el10.x86_64.rpm
     repoid: baseos
     size: 418970
@@ -319,13 +319,13 @@ arches:
     name: kmod-libs
     evr: 31-14.el10
     sourcerpm: kmod-31-14.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/libbpf-1.7.0-2.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/libbpf-1.8.0-1.el10.x86_64.rpm
     repoid: baseos
-    size: 200892
-    checksum: sha256:87fc5c3ef93bc357654cb68a67bce5fd6b64850134aefeb596e6e2a76338a314
+    size: 209215
+    checksum: sha256:151a4a6e4728c6c05ef26db639f364d8288ed7004521aec808a1a4bdd707e07c
     name: libbpf
-    evr: 2:1.7.0-2.el10
-    sourcerpm: libbpf-1.7.0-2.el10.src.rpm
+    evr: 2:1.8.0-1.el10
+    sourcerpm: libbpf-1.8.0-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/libcbor-0.11.0-3.el10.x86_64.rpm
     repoid: baseos
     size: 34953
@@ -2095,12 +2095,12 @@ arches:
     checksum: sha256:c711a66be887d5ebedc824f049542cff46e8ea2bd86e1ef0f6f676fb2149ac2a
     name: libisofs
     evr: 1.5.6-6.el10
-  - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/libvirt-12.9.0-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/libvirt-12.10.0-1.el10.src.rpm
     repoid: appstream-source
-    size: 10993071
-    checksum: sha256:a75789fb20a7096ee06e74cc1cd248c0315c7031b6e20cc51a0357d39da6b30f
+    size: 11127483
+    checksum: sha256:41305a0c160e1a77c8c621f1e08486d7f3afb250101719fdc31bcf78dd7fe071
     name: libvirt
-    evr: 12.9.0-1.el10
+    evr: 12.10.0-1.el10
   - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/libxkbcommon-1.7.0-4.el10.src.rpm
     repoid: appstream-source
     size: 561799
@@ -2215,12 +2215,12 @@ arches:
     checksum: sha256:8ee319d42bb5b097d247bebf2690bae1ae4d0ca8eb75ad71bb3175a278ae0a3c
     name: kmod
     evr: 31-14.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/libbpf-1.7.0-2.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/libbpf-1.8.0-1.el10.src.rpm
     repoid: baseos-source
-    size: 153700813
-    checksum: sha256:a547f385193c3f1e7c0fcb1c14cb129c1e25bd67883f873b6c770ce852a0cb0e
+    size: 156346831
+    checksum: sha256:4db6cba8f41ccd2e3dcf50869b7d9b82fd43b45a150a9105ba99e01ac142106d
     name: libbpf
-    evr: 2:1.7.0-2.el10
+    evr: 2:1.8.0-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/libcbor-0.11.0-3.el10.src.rpm
     repoid: baseos-source
     size: 310461
@@ -2287,12 +2287,12 @@ arches:
     checksum: sha256:596efc13c89e04234cc8a8e86f5f1fb690397fe448d51fc32b6dbf0c67e3309a
     name: lmdb
     evr: 0.9.32-4.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/lvm2-2.03.43-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/lvm2-2.03.44-1.el10.src.rpm
     repoid: baseos-source
-    size: 3513242
-    checksum: sha256:4bc770e1abc461618af7ee5657e0452b1ecf36e67f25a6cf70c66dc482081d04
+    size: 3634190
+    checksum: sha256:614495bd9d2fa3ed78bf96d8102aa541bd23db6f39bcaec2c0d2d5547fee00de
     name: lvm2
-    evr: 10:2.03.43-1.el10
+    evr: 10:2.03.44-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/net-tools-2.0-0.73.20160912git.el10.src.rpm
     repoid: baseos-source
     size: 295500
