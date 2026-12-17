@@ -697,13 +697,13 @@ arches:
     name: rubygem-fog-kubevirt
     evr: 1.8.0-2.el10
     sourcerpm: rubygem-fog-kubevirt-1.8.0-2.el10.src.rpm
-  - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman-tasks-13.2.4-1.el10.noarch.rpm
+  - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman-tasks-14.0.0-1.fm5_1.el10.noarch.rpm
     repoid: foreman-plugins
-    size: 1949224
-    checksum: sha256:6d3afe6f223e1e71522b44a2f96df0a7cd7ea87084fb9efe866f1d3142a4a1fe
+    size: 1948528
+    checksum: sha256:c23d850221bbdd18ae459476085344dedc756ec4faa72892e31b5bb5899cf658
     name: rubygem-foreman-tasks
-    evr: 13.2.4-1.el10
-    sourcerpm: rubygem-foreman-tasks-13.2.4-1.el10.src.rpm
+    evr: 14.0.0-1.fm5_1.el10
+    sourcerpm: rubygem-foreman-tasks-14.0.0-1.fm5_1.el10.src.rpm
   - url: https://yum.theforeman.org/plugins/5.1/el10/x86_64/rubygem-foreman_ansible-19.0.0-1.fm5_1.el10.noarch.rpm
     repoid: foreman-plugins
     size: 1231929
@@ -2507,12 +2507,12 @@ arches:
     checksum: sha256:e516db5657c6f4b88168365546d63f08f03fdb7feb901284acd55c895797302d
     name: rubygem-fog-kubevirt
     evr: 1.8.0-2.el10
-  - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman-tasks-13.2.4-1.el10.src.rpm
+  - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman-tasks-14.0.0-1.fm5_1.el10.src.rpm
     repoid: foreman-plugins-source
-    size: 429747
-    checksum: sha256:fb7ec2a1749e7ee07b0154224a391f142ae783f0fe6d367a504c524c931563b0
+    size: 430345
+    checksum: sha256:eafc1e3251cc0a283d476b3a086cdbcfb13a0e8087d0cfac97fd2201adf06238
     name: rubygem-foreman-tasks
-    evr: 13.2.4-1.el10
+    evr: 14.0.0-1.fm5_1.el10
   - url: https://yum.theforeman.org/plugins/5.1/el10/source/rubygem-foreman_ansible-19.0.0-1.fm5_1.el10.src.rpm
     repoid: foreman-plugins-source
     size: 380736
