@@ -123,13 +123,13 @@ arches:
     name: python3-resolvelib
     evr: 1.0.1-6.el10
     sourcerpm: python-resolvelib-1.0.1-6.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/rhel-system-roles-2.4.2-0.1.el10.noarch.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/rhel-system-roles-2.7.1-0.1.el10.noarch.rpm
     repoid: appstream
-    size: 5434284
-    checksum: sha256:d959e5f28a6f99d7fab840f4d4173d1c955e8d8c91891f090445e82815bd5f35
+    size: 6233873
+    checksum: sha256:78b90a881a9f5d65ab171762d200c2c2c9487fa8ac6f3e71746f46f17b7145f5
     name: rhel-system-roles
-    evr: 2.4.2-0.1.el10
-    sourcerpm: rhel-system-roles-2.4.2-0.1.el10.src.rpm
+    evr: 2.7.1-0.1.el10
+    sourcerpm: rhel-system-roles-2.7.1-0.1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/ruby-3.3.14-17.el10.x86_64.rpm
     repoid: appstream
     size: 38930
@@ -536,20 +536,20 @@ arches:
     name: python3-setuptools
     evr: 69.0.3-12.el10
     sourcerpm: python-setuptools-69.0.3-12.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-urllib3-1.26.19-4.el10.noarch.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-urllib3-1.26.19-7.el10.noarch.rpm
     repoid: baseos
-    size: 290920
-    checksum: sha256:6fbbff03a7a41aecb3e21ea6a01bafa05d5d2c7e35a84554e131ff1f8876ace4
+    size: 292630
+    checksum: sha256:c5dc5a27b02aa8152b685c9307395b5ff90bad00400a7224cf8e273380bc0d00
     name: python3-urllib3
-    evr: 1.26.19-4.el10
-    sourcerpm: python-urllib3-1.26.19-4.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
+    evr: 1.26.19-7.el10
+    sourcerpm: python-urllib3-1.26.19-7.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-31.el10.x86_64.rpm
     repoid: baseos
-    size: 18314
-    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
+    size: 18417
+    checksum: sha256:9e6720928f592651e22542a0f1cedb5671f0b7784c494b217000defd473ed87d
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-30.el10
-    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
+    evr: 4.19.1.1-31.el10
+    sourcerpm: rpm-4.19.1.1-31.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/sudo-1.9.17-13.p2.el10.x86_64.rpm
     repoid: baseos
     size: 1419078
@@ -1062,12 +1062,12 @@ arches:
     checksum: sha256:ea9d5d39625caf0a7e0be837b2291df4e93c91f8d36bac62bb8ce5ce7238cf2e
     name: python-resolvelib
     evr: 1.0.1-6.el10
-  - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/rhel-system-roles-2.4.2-0.1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/rhel-system-roles-2.7.1-0.1.el10.src.rpm
     repoid: appstream-source
-    size: 14720416
-    checksum: sha256:bd60dbe96367521a3988d54867fdb682b5afd897cb7f06e39d764f510d6a7e91
+    size: 15706009
+    checksum: sha256:8b9611db42e775d43e241e9e24b893a10ec2df8e7d599f2ab1815365ef2648db
     name: rhel-system-roles
-    evr: 2.4.2-0.1.el10
+    evr: 2.7.1-0.1.el10
   - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/ruby-3.3.14-17.el10.src.rpm
     repoid: appstream-source
     size: 16245386
@@ -1314,24 +1314,24 @@ arches:
     checksum: sha256:b3ebce130dc42384819eb9cec200c9b50d4f7184de5b6a5027eacebed630cfc4
     name: python-setuptools
     evr: 69.0.3-12.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/python-urllib3-1.26.19-4.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/python-urllib3-1.26.19-7.el10.src.rpm
     repoid: baseos-source
-    size: 340033
-    checksum: sha256:69601e8704a6a690a2948fb2060f2280d2118808cfd17174f4c470f592e9c5d1
+    size: 351884
+    checksum: sha256:1ac1d6fce948ebd1a2014482b5e0616f0103019d4dfb6d16768e46e17d68ac21
     name: python-urllib3
-    evr: 1.26.19-4.el10
+    evr: 1.26.19-7.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/python3.12-3.12.16-3.el10.src.rpm
     repoid: baseos-source
     size: 20986883
     checksum: sha256:ddeaa5901d41d506346af297e0a71579856a423b75b4b5e64cfb1de3a4762692
     name: python3.12
     evr: 3.12.16-3.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-31.el10.src.rpm
     repoid: baseos-source
-    size: 6084095
-    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
+    size: 6085291
+    checksum: sha256:f3acebd1cfe1f3c18a7693ce39449a2d7c3f0435da7b6a31f89ddc12f3203ef5
     name: rpm
-    evr: 4.19.1.1-30.el10
+    evr: 4.19.1.1-31.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/sudo-1.9.17-13.p2.el10.src.rpm
     repoid: baseos-source
     size: 5543593
