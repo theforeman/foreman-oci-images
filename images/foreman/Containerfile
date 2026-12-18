@@ -1,4 +1,4 @@
-FROM quay.io/foreman/base@sha256:27ba4f95360367ffd8a7c2b6fc9cebb7add4a42a874dbd68b3a1f2ebadb0896b
+FROM quay.io/foreman/base@sha256:c06ad3d3f488b8c7dcd441c69541956248a3d2eceb7ae9e308d21ede083fcb85
 
 LABEL org.opencontainers.image.title="Foreman" \
     org.opencontainers.image.description="Foreman is an open source lifecycle management tool for physical and virtual servers." \
