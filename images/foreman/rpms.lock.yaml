@@ -1901,13 +1901,13 @@ arches:
     name: rubygem-ruby2ruby
     evr: 2.5.2-3.el10
     sourcerpm: rubygem-ruby2ruby-2.5.2-3.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.0/el10/x86_64/rubygem-safemode-2.0.2-1.el10.noarch.rpm
+  - url: https://yum.theforeman.org/releases/5.0/el10/x86_64/rubygem-safemode-2.0.4-1.el10.noarch.rpm
     repoid: foreman
-    size: 20484
-    checksum: sha256:dc2dea5a2133fdb7428262dc0fa5aca32fda2639d442a8da3af8c6c03ed568a7
+    size: 21088
+    checksum: sha256:24d1e580f1257454c178c9fd80c32c4f5e303ea6b9d57eb26e731b22cb090d44
     name: rubygem-safemode
-    evr: 2.0.2-1.el10
-    sourcerpm: rubygem-safemode-2.0.2-1.el10.src.rpm
+    evr: 2.0.4-1.el10
+    sourcerpm: rubygem-safemode-2.0.4-1.el10.src.rpm
   - url: https://yum.theforeman.org/releases/5.0/el10/x86_64/rubygem-scoped_search-5.0.0-1.el10.noarch.rpm
     repoid: foreman
     size: 36097
@@ -3511,12 +3511,12 @@ arches:
     checksum: sha256:062b963a0c90055a0212793dc5800dc80e5f0cde051f72cbfad4a7e4617d0a69
     name: rubygem-ruby2ruby
     evr: 2.5.2-3.el10
-  - url: https://yum.theforeman.org/releases/5.0/el10/source/rubygem-safemode-2.0.2-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.0/el10/source/rubygem-safemode-2.0.4-1.el10.src.rpm
     repoid: foreman-source
-    size: 36001
-    checksum: sha256:b0085c4157fa543a0827ba43059ac4b07129e293919b6a5682169948e0d9157c
+    size: 38813
+    checksum: sha256:f72bff5b60dc63a977599230a59a352f9aaf0777ab64946b381e6579dd83b158
     name: rubygem-safemode
-    evr: 2.0.2-1.el10
+    evr: 2.0.4-1.el10
   - url: https://yum.theforeman.org/releases/5.0/el10/source/rubygem-scoped_search-5.0.0-1.el10.src.rpm
     repoid: foreman-source
     size: 81407
