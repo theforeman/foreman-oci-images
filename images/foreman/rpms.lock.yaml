@@ -914,69 +914,69 @@ arches:
     name: dynflow-utils
     evr: 2.0.1-2.el10
     sourcerpm: dynflow-utils-2.0.1-2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-5.1.0-0.6.rc2.el10.noarch.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 52456237
-    checksum: sha256:39db2fe8130a48d68c005770fc40acd72c63e1358b6b741be5be6939add0f48c
+    size: 52454291
+    checksum: sha256:2341d9c538a34f8fbd2a760d8488e6c2774db9e9d387cfbb1bb5da776d6352b3
     name: foreman
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-dynflow-sidekiq-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-dynflow-sidekiq-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 14045
-    checksum: sha256:8d01bc78efa97be7a167bea658fd692284a6a37946ec88d9aa03587ba242a2fb
+    size: 13998
+    checksum: sha256:ba216a3733c417bd2cb78c6903cac020518541bafa418f930ca2bc5aaa3c6a6c
     name: foreman-dynflow-sidekiq
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-ec2-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-ec2-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11604
-    checksum: sha256:b68f2a0cb0ef5cefc042cf35fdf5f821ebd37c95a77d40f46e3f04013776d35a
+    size: 11562
+    checksum: sha256:1bcc6b982f42ad56878c5c0277a64b0bde6530fe320c0d7fe65feef121df6d04
     name: foreman-ec2
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-libvirt-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-libvirt-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11780
-    checksum: sha256:2d369f4d1021e6650b33bf71331ddc4b753268830761d8a65f5a786cc7c703f4
+    size: 11737
+    checksum: sha256:4ac0f540dcab778ffc452a86d961636ede47349199a5c9030a5b304874268fe3
     name: foreman-libvirt
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-openstack-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-openstack-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11625
-    checksum: sha256:86ba224c65e4df837a26a02f6cc074c9f924bdfa4de3260748f6438fcb1065ec
+    size: 11579
+    checksum: sha256:90f2ebe8e1cde8c115931855020dfefcceac2edef7b55a988abbcbd076c8a50a
     name: foreman-openstack
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-postgresql-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-postgresql-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11648
-    checksum: sha256:b0e65eef6198eb6d934499bc1eda788608db383744db34c069cfab55b6806e13
+    size: 11610
+    checksum: sha256:813e533bc8fbd77226148a526fe584e09c64a0d1d5d9d928b17e2154c942e77e
     name: foreman-postgresql
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-redis-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-redis-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11571
-    checksum: sha256:39da53c084ba64a55655a414106bbdf318ca7e3b63c9d73d19e9d3c710ff126c
+    size: 11528
+    checksum: sha256:d57b360733e2da68a844d91e92fcd1d5933a676449a985ba73924f774c461f3a
     name: foreman-redis
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-service-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-service-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 13547
-    checksum: sha256:093b47e8a3789dfdf722cfb280f7518e0b21e9d59bc79575714acdc1a529b605
+    size: 13499
+    checksum: sha256:c709158cd2c8262cf38765e29dac37144a8c84926e82ce1e0311d8e880ab9da2
     name: foreman-service
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-vmware-5.1.0-0.6.rc2.el10.noarch.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/foreman-vmware-5.1.1-1.el10.noarch.rpm
     repoid: foreman
-    size: 11623
-    checksum: sha256:27517becc9a739afad87eba8e64a0d4401fbe620585c4aeb467f051db330faf2
+    size: 11580
+    checksum: sha256:a11fa5126123500e22e78f5ae716ab1bb7c9d5a3c3db462fc2660f82a81b8422
     name: foreman-vmware
-    evr: 5.1.0-0.6.rc2.el10
-    sourcerpm: foreman-5.1.0-0.6.rc2.el10.src.rpm
+    evr: 5.1.1-1.el10
+    sourcerpm: foreman-5.1.1-1.el10.src.rpm
   - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/python3-websockify-0.10.0-4.el10.noarch.rpm
     repoid: foreman
     size: 89482
@@ -2034,20 +2034,20 @@ arches:
     name: rubygem-version_gem
     evr: 1.1.17-1.el10
     sourcerpm: rubygem-version_gem-1.1.17-1.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/rubygem-websocket-driver-0.8.2-2.el10.x86_64.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/rubygem-websocket-driver-0.9.2-1.el10.x86_64.rpm
     repoid: foreman
-    size: 25535
-    checksum: sha256:5c6158de8026b19928fd860c28b998b00b6c7feff58d60bf4452acabd0d22710
+    size: 25808
+    checksum: sha256:8e90015fd30a3f13c3832de4ea96031d22347ac757b2e993bbad0453667a5296
     name: rubygem-websocket-driver
-    evr: 0.8.2-2.el10
-    sourcerpm: rubygem-websocket-driver-0.8.2-2.el10.src.rpm
-  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/rubygem-websocket-extensions-0.1.5-3.el10.noarch.rpm
+    evr: 0.9.2-1.el10
+    sourcerpm: rubygem-websocket-driver-0.9.2-1.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/rubygem-websocket-extensions-0.3.0-1.el10.noarch.rpm
     repoid: foreman
-    size: 11374
-    checksum: sha256:3ca9aa5562d523fa928f269509dcabdcbb1e90afe331dcd9120c823bbc1be7d7
+    size: 12107
+    checksum: sha256:d552671c71d33cac7b3e06a3e1697179074c606a162eba41ea64d09298f9add8
     name: rubygem-websocket-extensions
-    evr: 0.1.5-3.el10
-    sourcerpm: rubygem-websocket-extensions-0.1.5-3.el10.src.rpm
+    evr: 0.3.0-1.el10
+    sourcerpm: rubygem-websocket-extensions-0.3.0-1.el10.src.rpm
   - url: https://yum.theforeman.org/releases/5.1/el10/x86_64/rubygem-will_paginate-3.3.1-2.el10.noarch.rpm
     repoid: foreman
     size: 25506
@@ -2693,12 +2693,12 @@ arches:
     checksum: sha256:a046e64d0732c6559b903333cc599309755f9c21a0563e853fb720476fc8447e
     name: dynflow-utils
     evr: 2.0.1-2.el10
-  - url: https://yum.theforeman.org/releases/5.1/el10/source/foreman-5.1.0-0.6.rc2.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/source/foreman-5.1.1-1.el10.src.rpm
     repoid: foreman-source
-    size: 5949646
-    checksum: sha256:aac7e772ca5de81e5597a573666f11861b10847f7c55c47713d537fd94f60029
+    size: 5943507
+    checksum: sha256:d6867af67de6af4d2e351fd8b86f86f1de4f93a3bc8e6e2899fd10da4c0f6c49
     name: foreman
-    evr: 5.1.0-0.6.rc2.el10
+    evr: 5.1.1-1.el10
   - url: https://yum.theforeman.org/releases/5.1/el10/source/python-websockify-0.10.0-4.el10.src.rpm
     repoid: foreman-source
     size: 70383
@@ -3605,18 +3605,18 @@ arches:
     checksum: sha256:298f3f65edd27e72fd297963eb8b4a361c54b713fa3750a55501167e59391fca
     name: rubygem-version_gem
     evr: 1.1.17-1.el10
-  - url: https://yum.theforeman.org/releases/5.1/el10/source/rubygem-websocket-driver-0.8.2-2.el10.src.rpm
+  - url: https://yum.theforeman.org/releases/5.1/el10/source/rubygem-websocket-driver-0.9.2-1.el10.src.rpm
     repoid: foreman-source
-    size: 37443
-    checksum: sha256:17346a638a838b6fc7a9e3da52dbbacdaa3e51a967507c283f9ba51e8b3e5628
+    size: 38374
+    checksum: sha256:fb16624ffa6b2a95a67860cb66c31e835e5607d8ae8240db781401235219f8a6
     name: rubygem-websocket-driver
-    evr: 0.8.2-2.el10
-  - url: https://yum.theforeman.org/releases/5.1/el10/source/rubygem-websocket-extensions-0.1.5-3.el10.src.rpm
+    evr: 0.9.2-1.el10
+  - url: https://yum.theforeman.org/releases/5.1/el10/source/rubygem-websocket-extensions-0.3.0-1.el10.src.rpm
     repoid: foreman-source
-    size: 20203
-    checksum: sha256:aa47bca24aa7380a85928fa52662d46a24e632d8adf1a939a7faaf7918c245eb
+    size: 21268
+    checksum: sha256:3406cbed63a5486a054db3332fbc2cb103c70045269ff7b3311eb1071bb93162
     name: rubygem-websocket-extensions
-    evr: 0.1.5-3.el10
+    evr: 0.3.0-1.el10
   - url: https://yum.theforeman.org/releases/5.1/el10/source/rubygem-will_paginate-3.3.1-2.el10.src.rpm
     repoid: foreman-source
     size: 47137
