@@ -26,13 +26,27 @@ ENV RAILS_SERVE_STATIC_FILES=true
 CMD /usr/share/foreman/bin/rails server --environment production --pid /tmp/rails.pid
 EXPOSE 3000/tcp
 
-ARG FOREMAN_PLUGINS="foreman-tasks foreman_remote_execution katello foreman_google foreman_azure_rm foreman_kubevirt foreman_ovirt foreman_rh_cloud foreman_ansible foreman_webhooks foreman_virt_who_configure foreman_openscap"
+ARG FOREMAN_PLUGINS="foreman-tasks foreman_remote_execution katello foreman_google foreman_azure_rm foreman_kubevirt foreman_ovirt foreman_rh_cloud foreman_ansible foreman_webhooks foreman_virt_who_configure foreman_openscap foreman_bootdisk"
 
 RUN set -eu; for PLUGIN in ${FOREMAN_PLUGINS}; do \
     echo $PLUGIN; \
     dnf install --nodocs -y "rubygem($PLUGIN)"; \
     echo "gem '$PLUGIN' if ENV.fetch('FOREMAN_ENABLED_PLUGINS', '').split.include?('$PLUGIN') || ENV.fetch('FOREMAN_ENABLED_PLUGINS', nil).nil?" > /usr/share/foreman/bundler.d/$PLUGIN.rb; \
   done; dnf clean all
+
+# foreman_bootdisk needs shim and mtools to build UEFI boot disks. The plugin
+# looks for GRUB files in /var/lib/tftpboot/grub2 and then /var/lib/foreman/bootdisk,
+# neither of which is provided in the container, so link the EFI binaries there.
+RUN set -eu; \
+    dnf install --nodocs -y shim-x64 mtools && dnf clean all; \
+    EFI_DIR=$(dirname "$(ls /boot/efi/EFI/*/shimx64.efi)"); \
+    chmod -R a+rX "${EFI_DIR}"; \
+    install -d -m 0755 /var/lib/foreman/bootdisk; \
+    for EFI in grubx64.efi shimx64.efi mmx64.efi; do \
+      test -f "${EFI_DIR}/${EFI}"; \
+      ln -s "${EFI_DIR}/${EFI}" "/var/lib/foreman/bootdisk/${EFI}"; \
+    done; \
+    for BIN in xorrisofs isohybrid mkfs.msdos mcopy; do command -v "$BIN" >/dev/null; done
 
 RUN rm /usr/share/foreman/config/initializers/encryption_key.rb /etc/foreman/encryption_key.rb
 
